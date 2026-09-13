@@ -4,6 +4,8 @@ A modern movie and TV show discovery web application built with **Next.js, React
 
 CineHub lets users discover movies and TV shows using live data from The Movie Database (TMDB), with search, filtering, sorting, ratings, cast information, and dedicated detail pages.
 
+### 🌐 [Live Demo](https://cinehub-psi.vercel.app)
+
 ## ✨ Features
 
 ### 🎥 Movies
