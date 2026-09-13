@@ -54,6 +54,7 @@ cinehub/
 ├── lib/
 │   └── tmdb.ts          # TMDB API helpers and TypeScript types
 ├── public/              # Static assets
+├── screenshots/         # Project screenshots
 └── README.md
 ```
 
@@ -94,7 +95,25 @@ Visit `http://localhost:3000` in your browser.
 
 ## 📸 Screenshots
 
-Project screenshots will be added here to showcase the homepage, movie discovery, TV discovery, and detail pages.
+### 🏠 Home
+
+![CineHub Home](screenshots/home.png)
+
+### 🔥 Trending Movies
+
+![CineHub Trending Movies](screenshots/trending.png)
+
+### 🎥 Movie Discovery
+
+![CineHub Movies](screenshots/movies.png)
+
+### 📺 TV Show Discovery
+
+![CineHub TV Shows](screenshots/tv-shows.png)
+
+### 🎬 Movie Details
+
+![CineHub Movie Details](screenshots/movie-details.png)
 
 ## 📊 Data Source
 
