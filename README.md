@@ -1,129 +1,135 @@
 # CineHub 🎬
 
-CineHub is a movie and TV show discovery web application built as part of an internship assignment.  
-It allows users to browse, search, sort, and filter movies and TV shows using real-world data from the TMDB API.
+A modern movie and TV show discovery web application built with **Next.js, React, TypeScript, Tailwind CSS, and the TMDB API**.
 
----
+CineHub lets users discover movies and TV shows using live data from The Movie Database (TMDB), with search, filtering, sorting, ratings, cast information, and dedicated detail pages.
 
-## 🚀 Features
+## ✨ Features
 
-### Movies
-- Browse popular movies
+### 🎥 Movies
+- Browse trending and popular movies
 - Search movies by title
 - Filter movies by genre
-- Sort by rating and release date
-- Movie detail pages with cast and overview
+- Sort and discover movies using TMDB data
+- View movie details, ratings, overview, and cast
 
-### TV Shows
-- Browse trending and popular TV shows
-- View top-rated TV shows
+### 📺 TV Shows
+- Browse trending, popular, and top-rated TV shows
 - Search TV shows
 - Filter by genre
-- TV show detail pages
+- View dedicated TV show detail pages
 
-### UI & UX
+### 🎨 User Experience
 - Modern dark-themed interface
-- Responsive design
-- Animated hover effects on movie and TV cards
-- Clean navigation with App Router
+- Responsive layouts for different screen sizes
+- Interactive movie and TV cards
+- Homepage carousel
+- Clean navigation using the Next.js App Router
 
----
+## 🛠️ Tech Stack
 
-## 🛠 Tech Stack
+| Technology | Purpose |
+| --- | --- |
+| **Next.js 16** | Application framework and App Router |
+| **React 19** | User interface |
+| **TypeScript** | Type-safe development |
+| **Tailwind CSS** | Styling and responsive design |
+| **TMDB API** | Live movie and TV show data |
 
-- **Next.js 16** (App Router)
-- **TypeScript**
-- **Tailwind CSS**
-- **TMDB API**
-- **Vercel-ready deployment**
+## 🧠 How It Works
 
----
+CineHub retrieves movie and TV metadata dynamically from the **TMDB REST API**. The application uses reusable TypeScript helpers for API requests and supports movie discovery, search, genres, details, credits, and TV data.
+
+The TMDB integration also includes request error handling, retry logic, timeouts, and production revalidation to improve reliability.
 
 ## 📂 Project Structure
-app/
-├─ page.tsx # Home page
-├─ movies/ # Movies routes
-├─ tv/ # TV shows routes
-components/
-├─ Navbar.tsx
-├─ HomeCarousel.tsx
-lib/
-├─ tmdb.ts # TMDB API helper functions
 
----
-
----
-
-## ⚙️ Setup Instructions (IMPORTANT)
-
-Follow these steps **in order**:
-
-### 1️⃣ Clone the repository
-```bash
-git clone <your-repository-url>
-cd cinehub
-
+```text
+cinehub/
+├── app/                 # Next.js App Router pages
+│   ├── movies/          # Movie routes and detail pages
+│   ├── tv/              # TV show routes and detail pages
+│   └── page.tsx         # Homepage
+├── components/          # Reusable UI components
+├── lib/
+│   └── tmdb.ts          # TMDB API helpers and TypeScript types
+├── public/              # Static assets
+└── README.md
 ```
-### 2️⃣ Install dependencies
+
+## ⚙️ Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/saadrahmans/cinehub.git
+cd cinehub
+```
+
+### 2. Install dependencies
+
 ```bash
 npm install
 ```
-### 3️⃣ Create environment file
+
+### 3. Configure the TMDB API key
+
+Create a `.env.local` file in the project root:
+
 ```env
 TMDB_API_KEY=your_tmdb_api_key_here
----
 ```
-### 4️⃣ Run the development server
+
+You will need your own TMDB API key to run the application locally.
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
-```
-### 5️⃣ Open the app
 
-Open your browser and go to:
-http://localhost:3000
+### 5. Open CineHub
+
+Visit `http://localhost:3000` in your browser.
+
+## 📸 Screenshots
+
+Project screenshots will be added here to showcase the homepage, movie discovery, TV discovery, and detail pages.
+
+## 📊 Data Source
+
+CineHub uses movie and TV metadata from **The Movie Database (TMDB)**, including titles, genres, ratings, release dates, posters, overviews, and cast information.
+
+No web scraping is used; application data is retrieved through the TMDB API.
+
+## 📚 What I Learned
+
+Building CineHub helped me gain practical experience with:
+
+- Building applications with Next.js and the App Router
+- Working with React and TypeScript
+- Integrating a third-party REST API
+- Handling asynchronous API requests and errors
+- Creating reusable API helper functions and typed data models
+- Building responsive interfaces with Tailwind CSS
+- Structuring a modern web application
+
+## 🚀 Future Improvements
+
+- User authentication
+- Personal watchlists and favorites
+- Pagination or infinite scrolling
+- Improved caching and performance optimization
+- Enhanced homepage animations
+- More advanced discovery filters
+
+## 👨‍💻 Author
+
+**Mohammad Saad ur Rahman**
+
+- GitHub: [saadrahmans](https://github.com/saadrahmans)
+- LinkedIn: [Mohammad Saad ur Rahman](https://www.linkedin.com/in/mohammad-saad-ur-rahman/)
 
 ---
 
-## 📊 Dataset Used
-
-- **Dataset:** Movies and TV Shows metadata
-- **Source:** The Movie Database (TMDB)
-- **URL:** https://www.themoviedb.org/
-- **Data includes:** title, genre, rating, release date, posters, and cast
-
----
-
-## 🔍 Data Collection Method
-
-Data was fetched using the official **TMDB REST API**.  
-No scraping was performed. All data is retrieved dynamically at runtime using secure API requests.
-
----
-
-## 🎨 Design Inspiration
-
-- Netflix & IMDb-style content layout
-- Card-based UI for discoverability
-- Focus on clean typography and dark theme for readability
-
----
-
-## 🤖 AI Prompt Examples Used
-
-1. *“Design a clean movie discovery UI using Next.js and Tailwind CSS”*
-2. *“Create a reusable TMDB API helper with error handling in TypeScript”*
-3. *“Improve UX with hover animations for media cards”*
-
----
-
-## 🚀 Future Improvements (With 2 More Days)
-
-- Add user authentication and watchlists
-- Improve homepage carousel animations
-- Add pagination or infinite scrolling
-- Performance optimizations and caching improvements
-
-
-
-
-
+> CineHub was built as a hands-on project to strengthen my experience with modern web development, API integration, and TypeScript.
